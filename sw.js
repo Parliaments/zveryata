@@ -1,4 +1,4 @@
-const CACHE='zveryata-2';
+const CACHE='zveryata-3';
 const FILES=['./','manifest.webmanifest','icons/180.png','icons/192.png','icons/512.png','icons/maskable.png'];
 const FONTS=['https://fonts.googleapis.com','https://fonts.gstatic.com'];
 
