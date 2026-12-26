@@ -7,6 +7,7 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "orientation": "any",
   "background_color": "#ffcf33",
   "theme_color": "#ffcf33",
   "categories": ["games", "kids"],
